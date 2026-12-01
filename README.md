@@ -62,7 +62,6 @@ La decisión de consultar **siempre primero** la base vectorial la toma el grafo
 ├─ ingest.py                 # carga documentos (.md), chunking, embeddings y vector store
 ├─ grap.py                   # estado, nodos, rutas condicionales y grafo de LangGraph
 ├─ data/                     # documentos del perfil a indexar (info.md)
-├─ bitacora de errores.md    # bitácora de errores y aprendizajes
 ├─ api.py                    # reservado para futura API con FastAPI
 └─ requirements.txt
 ```
@@ -117,7 +116,3 @@ El umbral de similitud (`THRESHOLD`) se evaluó comparando la similitud coseno d
 - [ ] Decidir si la búsqueda web aplica a preguntas sobre mi perfil
 - [ ] API con FastAPI y límites de uso
 - [ ] Dockerfile y pruebas del enrutamiento del grafo
-
-## Bitácora de aprendizaje
-
-Además del código, llevé un registro de los errores que tuve y cómo los resolví: [bitacora de errores.md](bitacora%20de%20errores.md).
