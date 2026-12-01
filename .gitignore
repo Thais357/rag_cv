@@ -1,0 +1,11 @@
+# Entorno virtual y variables locales
+.venv/
+.env
+.env.*
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+
+# Notas locales
+bitacora de errores.md

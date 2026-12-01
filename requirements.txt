@@ -1,0 +1,13 @@
+# Núcleo LangChain / LangGraph
+langchain==1.5.2
+langgraph==1.2.23
+langchain-core==1.8.3
+langchain-community==0.4.2
+langchain-text-splitters==1.1.3
+typing-extensions==4.16.0
+
+# Modelo y embeddings locales (Ollama)
+langchain-ollama==1.1.0
+
+# Búsqueda web (DuckDuckGo)
+ddgs==9.16.1
